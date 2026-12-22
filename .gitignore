@@ -1,0 +1,18 @@
+.venv/
+__pycache__/
+*.pyc
+patient_requests.db
+training_data/merged_9class/
+
+# Generated model outputs and evaluation
+skin_health.db
+skin_disease_model_9class.keras
+class_names.json
+evaluation_results.json
+training_history.json
+accuracy.png
+loss.png
+confusion_matrix.png
+.streamlit/secrets.toml
+skin-disease-datasaet/
+training_data/
